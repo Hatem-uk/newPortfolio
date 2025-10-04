@@ -1,0 +1,138 @@
+HATEM RABEA
+Web Developer
+xavio1115@gmail.com 01101980053 cairo 
+linkedin.com/in/hatem-rabea-hamde-6b05a0224/ Egypt Postponed male
+
+CAREER SUMMARY:
+Adaptable Full-Stack Web Developer with expertise in Laravel, PHP, MySQL, Bootstrap, and JavaScript, specializing in building high-quality web solutions. Skilled in leading cross-functional teams (frontend, UI/UX, analysis) to deliver projects aligned with business goals. Strong problem-solver with the ability to optimize performance and guide teams under pressure.
+
+WORK EXPERIENCE:
+NTI
+Web Design internship
+•Developed and maintained web applications using HTML, CSS, Bootstrap, JavaScript, and MySQL
+05/2023 – 07/2023
+•Built user-friendly interfaces and implemented features in collaboration with cross-functional teams
+•Utilized Docker for deployment
+
+Web Development using Php and Laravel internship
+•Built responsive full-stack web applications using Laravel, PHP, HTML, CSS, Bootstrap, and JavaScript
+11/2023 – 02/2024
+•Leveraged Blade templates, Eloquent ORM, and MySQL
+•Created reusable helpers, optimized queries, and implemented authentication with Laravel Breeze
+
+Freelancing
+Full stack developer using React and Laravel
+•Built and delivered 9+ full-stack web applications using Laravel and React, covering the entire development lifecycle
+10/2022 – 05/2025
+•Refactored backend logic and optimized Eloquent ORM queries, reducing database response time by up to 50%
+•Improved page load times by 40% on average through optimized routing, caching, and asset minification
+•Replaced repetitive logic with custom helper libraries, cutting development time by 30%
+•Enhanced API response speed by 35% via route throttling and query optimization
+•Integrated lightweight, responsive UI components with React and Tailwind CSS, reducing frontend rendering time by 45%
+
+Freelance Web Developer
+Payment Website
+•Built a Payment website to pay from anywhere
+01/2023 – 02/2023
+•The website has +8 pages with a dashboard to add and delete payments and more
+•I build websites using Laravel and tailwind.css, SQL
+•Link https://paydash.cloud/public/
+
+Technical Skills
+Programming & Frameworks: — PHP, Laravel   JS,React.js
+API Integrations & Payment Gateways — Al Rajhi, edfapay, Moyasar, Paymob, Stripe, PayPal, myfatoorh, Tap
+Front-End & Tools — HTML, CSS, JavaScript
+Databases & Cloud — MySQL, SQL, ORAQL, Redis, Firebase, Docker
+DevOps & Infrastructure — Git, GitHub, Linux, Nginx, Apache, VPS (Ubuntu servers), Vercel, Railway, Render,
+- Bootstrap, Tailwind CSS, MUI, React.js (with components, hooks, routing) — Familiar with responsive design, component-based structure, and clean Ul practices
+
+Certifications & Training
+Career Development Program (Levels 1-2-3)
+National Telecommunication Institute (NTI)
+•Total Hours: 1 hours Score: 85%
+08/2024 – 11/2024
+•Student ID: 110068
+
+Digital Egypt Youth Program - Web Development (PHP, MySQL, Laravel)
+National Telecommunication Institute (NTI)
+•Score: 97% Total Hours: 120 hrs
+11/2023 – 02/2024
+•Student ID: 110068
+
+Digital Egypt Youth Program - Web Design
+National Telecommunication Institute (NTI)
+•Score: 90% Total Hours: 120 hrs
+05/2023 – 07/2023
+•Student ID: 110068
+
+PROJECTS:
+Trading & E-Learning Platform Enhancement
+•Joined mid-project to enhance and debug a complex legacy Laravel system I didn't originally build.
+06/2025 – 06/2025
+•Refactored over 0% of backend logic, resolving critical errors in booking, payment, and content modules.
+•Improved API response time by ~5% through query optimization and caching, and reduced error rate by 60% by stabilizing logic flow and fixing hidden exceptions.
+•Worked closely with frontend developers to align functionality and ensure seamless user experience across trading and course modules.
+•Tech Stack: Laravel, MySQL
+•https://tradingsociety.net.
+
+Real Estate Website & Mobile App Development
+•Took over a failed real estate project originally built by a full dev team in Cairo
+08/2024 – 03/2025
+•Within 1 month, stabilized the legacy code and fixed critical logic issues
+•Over 6 months, added major features including a multi-vendor marketplace, dynamic construction cost estimation, smart invoice generation, and admin dashboard
+•Achieved 55% improvement in API response speed and 50% reduction in page load time
+•Led collaboration with UI/UX, Flutter, and system analysis teams
+•Tech Stack: Laravel, MySQL, Blade, REST APIs, Bootstrap, Flutter
+
+Smart Parking System - Starting in Jeddah, Expanding Across Saudi Arabia
+Flutter App + Laravel Dashboard & API
+•Developed a Flutter app + Laravel dashboard & API for parking management
+10/2024 – 02/2025
+•Features: live availability, booking system, partner control, and admin tools
+•Role: Full-stack developer (Laravel) and team lead for UI/UX, system analysis, and Flutter developers
+
+Agency Website
+•Developed a full-featured agency website with 12+ responsive pages
+06/2024 – 07/2024
+•Built a custom Laravel dashboard for admins to manage content
+•Optimized performance, achieving 40% faster page loads
+•Tech Stack: Laravel, MySQL, HTML, CSS, JavaScript, Bootstrap
+
+Al Voice Assistant (Local Prototype)
+•Developed a bilingual (Arabic/English) AI assistant with voice and text input
+05/2025 – 05/2025
+•Built with JavaScript, featuring smart UI for voice commands and quick suggestions
+•Planned Laravel backend integration for enterprise scalability
+
+Dental Clinic Management System
+•Built a role-based system (Admin, Doctor, Patient) with Laravel API and React.js.
+•Solved complex booking logic, secure access control, and real-time doctor status.
+•Optimized API usage, cutting frontend requests by 35% and improving system performance.
+•Tech Stack: Laravel, React.js, MySQL
+
+Blog website
+•Built a Blog website to show and add posts from anywhere
+•The website has +6 pages with a dashboard to add and delete post and more
+•https://rctapp.com/
+•https://futureapptechnology.com/
+•I build websites using Laravel and tailwind.css, MYSQL, Apache, XAMPP
+
+Frontend Practice Projects
+• Portfolio Website: https://virtual-lr-eight.vercel.app/
+• Dentist Website: https://dentist111.vercel.app/
+• Movie Website: https://moviex-e64f.vercel.app/
+• Vodo Company Website: https://vodo1.vercel.app/
+
+Skills & Competencies
+Communication
+Clear and effective expression of ideas, both verbally and in writing.
+Time Management
+Proven ability to prioritize tasks and meet deadlines efficiently.
+Teamwork
+Collaborative approach to achieving shared goals in group settings.
+Problem-Solving
+Strong analytical thinking to identify challenges and implement practical solutions.
+Adaptability
+Flexibility to thrive in dynamic environments and embrace change.
+Creativity
+Innovative thinking to develop unique ideas and solutions.
