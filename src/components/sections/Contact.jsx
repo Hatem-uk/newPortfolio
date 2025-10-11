@@ -1,6 +1,7 @@
-import React, { useState } from 'react'
+import React, { useState, useEffect } from 'react'
 import { motion } from 'framer-motion'
 import { useInView } from 'react-intersection-observer'
+import { useForm, ValidationError } from '@formspree/react'
 import { 
   FaEnvelope, 
   FaPhone, 
@@ -33,6 +34,9 @@ const Contact = () => {
     message: ''
   })
 
+  // Formspree hook (form ID from your example)
+  const [formspreeState, formspreeHandleSubmit] = useForm('mdkwwyqa')
+
   const handleInputChange = (e) => {
     const { name, value } = e.target
     setFormData(prev => ({
@@ -41,31 +45,38 @@ const Contact = () => {
     }))
   }
 
+  // Wrapper submit handler that delegates to Formspree and keeps your UI (formStatus)
   const handleSubmit = async (e) => {
     e.preventDefault()
     setFormStatus({ isSubmitting: true, isSuccess: false, isError: false, message: '' })
 
-    // Simulate form submission
-    try {
-      await new Promise(resolve => setTimeout(resolve, 2000))
-      
+    // Delegate actual POST to Formspree
+    await formspreeHandleSubmit(e)
+    // formspreeState will update; we sync it via useEffect below
+  }
+
+  // Sync Formspree state into your existing formStatus UI
+  useEffect(() => {
+    if (formspreeState.succeeded) {
       setFormStatus({
         isSubmitting: false,
         isSuccess: true,
         isError: false,
         message: 'Thank you! Your message has been sent successfully.'
       })
-      
       setFormData({ name: '', email: '', subject: '', message: '' })
-    } catch (error) {
+    } else if (formspreeState.errors && formspreeState.errors.length > 0) {
       setFormStatus({
         isSubmitting: false,
         isSuccess: false,
         isError: true,
         message: 'Sorry, there was an error sending your message. Please try again.'
       })
+    } else {
+      // keep submitting flag in sync
+      setFormStatus(prev => ({ ...prev, isSubmitting: formspreeState.submitting }))
     }
-  }
+  }, [formspreeState.succeeded, formspreeState.errors, formspreeState.submitting])
 
   const contactInfo = [
     {
@@ -281,6 +292,11 @@ const Contact = () => {
                     className="w-full px-4 py-3 bg-white dark:bg-dark-900 border border-light-300 dark:border-dark-600 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all duration-300 text-dark-900 dark:text-light-50"
                     placeholder="your.email@example.com"
                   />
+                  <ValidationError
+                    prefix="Email"
+                    field="email"
+                    errors={formspreeState.errors}
+                  />
                 </motion.div>
 
                 {/* Subject Field */}
@@ -322,6 +338,11 @@ const Contact = () => {
                     className="w-full px-4 py-3 bg-white dark:bg-dark-900 border border-light-300 dark:border-dark-600 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all duration-300 text-dark-900 dark:text-light-50 resize-none"
                     placeholder="Tell me about your project..."
                   />
+                  <ValidationError
+                    prefix="Message"
+                    field="message"
+                    errors={formspreeState.errors}
+                  />
                 </motion.div>
 
                 {/* Status Message */}
@@ -347,15 +368,15 @@ const Contact = () => {
                 {/* Submit Button */}
                 <motion.button
                   type="submit"
-                  disabled={formStatus.isSubmitting}
+                  disabled={formspreeState.submitting}
                   className="w-full btn-primary group relative overflow-hidden disabled:opacity-50 disabled:cursor-not-allowed"
-                  whileHover={{ scale: formStatus.isSubmitting ? 1 : 1.02 }}
-                  whileTap={{ scale: formStatus.isSubmitting ? 1 : 0.98 }}
+                  whileHover={{ scale: formspreeState.submitting ? 1 : 1.02 }}
+                  whileTap={{ scale: formspreeState.submitting ? 1 : 0.98 }}
                   initial={{ opacity: 0, y: 20 }}
                   animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
                   transition={{ duration: 0.6, delay: 0.7 }}
                 >
-                  {formStatus.isSubmitting ? (
+                  {formspreeState.submitting ? (
                     <div className="flex items-center justify-center space-x-2">
                       <div className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin" />
                       <span>Sending...</span>

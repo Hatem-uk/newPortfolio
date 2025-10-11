@@ -12,7 +12,10 @@ import {
 
 const Services = () => {
   const { ref, inView } = useInView({
-    threshold: 0.2,
+    // Lower threshold and add rootMargin so the section is detected earlier on small screens.
+    // Many mobile viewports won't meet a high threshold because elements are large; this helps trigger visibility sooner.
+    threshold: 0.05,
+    rootMargin: '0px 0px -20% 0px',
     triggerOnce: true
   })
 
